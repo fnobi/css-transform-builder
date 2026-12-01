@@ -4,6 +4,13 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
+    ignore:
+      # ts-jest が対応するまで TypeScript のメジャー更新は保留
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
+      # CI の Node バージョン (22.x) に合わせるため、メジャー更新は手動で行う
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
     groups:
       dev-dependencies:
         dependency-type: "development"
