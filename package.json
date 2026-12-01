@@ -16,14 +16,12 @@
   ],
   "author": "Fujisawa Shin",
   "license": "ISC",
-  "dependencies": {
-    "typescript": "^5.5.4"
-  },
   "devDependencies": {
-    "@types/jest": "^29.5.12",
-    "@types/node": "^22.4.2",
-    "jest": "^29.7.0",
-    "ts-jest": "^29.2.4"
+    "@types/jest": "^30.0.0",
+    "@types/node": "^22.20.7",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.15",
+    "typescript": "^5.9.3"
   },
   "repository": {
     "type": "git",
@@ -32,5 +30,9 @@
   "bugs": {
     "url": "https://github.com/fnobi/css-transform-builder/issues"
   },
-  "homepage": "https://github.com/fnobi/css-transform-builder#readme"
+  "homepage": "https://github.com/fnobi/css-transform-builder#readme",
+  "overrides": {
+    "glob": "^14.0.7",
+    "minimatch": "^11.0.10"
+  }
 }
