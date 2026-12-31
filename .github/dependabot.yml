@@ -5,7 +5,7 @@ updates:
     schedule:
       interval: "monthly"
     ignore:
-      # ts-jest が対応するまで TypeScript のメジャー更新は保留
+      # ts-jest が TypeScript 7 に対応するまで (peer: typescript <7) メジャー更新は保留
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
       # CI の Node バージョン (22.x) に合わせるため、メジャー更新は手動で行う
