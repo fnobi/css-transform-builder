@@ -5,6 +5,8 @@
     "lib": ["es2018"],
     "strict": true,
     "esModuleInterop": true,
+    "rootDir": "./src",
+    "types": ["node", "jest"],
     "outDir": "./dist/",
     "declaration": true,
     "sourceMap": true
