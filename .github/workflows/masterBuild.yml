@@ -16,7 +16,7 @@ jobs:
       ACTIONS_NODE_VERSION: 22.x
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -33,14 +33,14 @@ jobs:
           git checkout ${workingBranch}-build
           git merge ${workingBranch} --no-ff -m "merge "$workingBranch
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: ${{ env.ACTIONS_NODE_VERSION }}
           registry-url: "https://registry.npmjs.org"
 
       - run: npm ci
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: node_modules
           key: ${{ runner.os }}-node-${{ hashFiles(format('**/{0}',env.ACTIONS_LOCK_FILE)) }}
